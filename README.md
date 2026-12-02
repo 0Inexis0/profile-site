@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/banner.svg" alt="profile-site" width="100%">
+</p>
+
 # profile-site
 
 A minimal personal profile page: your picture, your name, a short bio, all
@@ -6,6 +10,10 @@ animated starfield.
 
 No framework and no build step. All your content lives in **one file**,
 `public/profile.js`, which stays on your machine and is never committed.
+
+<p align="center">
+  <img src="docs/preview.png" alt="Preview of the page on desktop and phone, showing the example profile" width="100%">
+</p>
 
 ## Features
 
@@ -62,6 +70,7 @@ public/
 ├── 404.html
 └── img/
 server.js               Small Express server with security headers
+docs/                   Images for this README
 ```
 
 ## Customizing

@@ -32,8 +32,8 @@ window.PROFILE = {
     //   - discord with "servers": the icon opens a small menu with your
     //     username (click to copy) and your servers
     accounts: [
-        { platform: "github",  name: "your-name", url: "https://github.com/your-name" },
-        { platform: "youtube", name: "@yourname", url: "https://www.youtube.com/@yourname" },
+        { platform: "twitch",    name: "yourname",  url: "https://www.twitch.tv/yourname" },
+        { platform: "youtube",   name: "@yourname", url: "https://www.youtube.com/@yourname" },
         {
             platform: "discord",
             name: "yourname",
@@ -41,11 +41,16 @@ window.PROFILE = {
                 { name: "My Server", note: "Come say hi", url: "https://discord.gg/example" }
             ]
         },
-        { platform: "xbox",    name: "YourGamertag" }
+        { platform: "instagram", name: "yourname",  url: "https://www.instagram.com/yourname/" },
+        { platform: "github",    name: "your-name", url: "https://github.com/your-name" },
+        { platform: "spotify",   name: "yourname",  url: "https://open.spotify.com/user/yourname" },
+        { platform: "steam",     name: "yourname",  url: "https://steamcommunity.com/id/yourname/" },
+        { platform: "xbox",      name: "YourGamertag" }
     ],
 
     // Listed under "Projects". "url" is optional.
     projects: [
-        { name: "Cool Project", description: "One sentence about what it does.", url: "https://example.com" }
+        { name: "Cool Project",  description: "One sentence about what it does.", url: "https://example.com" },
+        { name: "Side Project",  description: "Something you're tinkering with." }
     ]
 };
