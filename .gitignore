@@ -1,0 +1,15 @@
+# Your personal content stays local (see public/profile.example.js)
+public/profile.js
+public/img/avatar.*
+!public/img/avatar-example.svg
+
+node_modules/
+npm-debug.log*
+.env
+.DS_Store
+Thumbs.db
+
+# Local editor/tool settings
+.claude/
+.vscode/
+.idea/

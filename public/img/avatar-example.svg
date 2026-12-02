@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Placeholder avatar used by profile.example.js -->
+  <rect width="256" height="256" fill="#1b2a22"/>
+  <circle cx="128" cy="100" r="44" fill="#45d97f" opacity="0.55"/>
+  <path d="M48 236c8-48 42-76 80-76s72 28 80 76Z" fill="#45d97f" opacity="0.55"/>
+</svg>

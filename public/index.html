@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profile</title>
+<meta name="description" content="">
+<meta name="theme-color" content="#07090a">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<!--
+  All content comes from profile.js (see profile.example.js).
+  stars.js draws the background, icons.js holds the platform logos,
+  site.js loads the profile and builds the page.
+-->
+<script src="/stars.js" defer></script>
+<script src="/icons.js" defer></script>
+<script src="/site.js" defer></script>
+</head>
+<body>
+
+<div class="bg" aria-hidden="true">
+  <canvas class="stars" id="stars"></canvas>
+  <div class="vignette"></div>
+</div>
+
+<main class="wrap" id="page" hidden>
+
+  <header class="profile">
+    <img class="avatar" id="avatar" alt="" width="112" height="112">
+    <h1 class="name" id="name"></h1>
+  </header>
+
+  <nav class="socials" id="socials" aria-label="Accounts"></nav>
+  <p class="account-label" id="account-label" aria-hidden="true">&nbsp;</p>
+
+  <p class="about" id="bio"></p>
+
+  <section class="section" id="projects" aria-labelledby="h-proj">
+    <h2 id="h-proj">Projects</h2>
+  </section>
+
+  <footer class="foot" id="foot"></footer>
+
+</main>
+
+<noscript><p class="noscript">This page needs JavaScript to show its content.</p></noscript>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
