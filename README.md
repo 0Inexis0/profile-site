@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="profile-site" width="100%">
+  <img src="docs/header.svg" alt="profile-site" width="100%">
 </p>
 
 # profile-site
@@ -12,7 +12,7 @@ No framework and no build step. All your content lives in **one file**,
 `public/profile.js`, which stays on your machine and is never committed.
 
 <p align="center">
-  <img src="docs/preview.png" alt="Preview of the page on desktop and phone, showing the example profile" width="100%">
+  <img src="docs/screenshot.png" alt="Preview of the page on desktop and phone, showing the example profile" width="100%">
 </p>
 
 ## Features
