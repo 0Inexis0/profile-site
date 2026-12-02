@@ -2,7 +2,13 @@
   <img src="docs/header.svg" alt="profile-site" width="100%">
 </p>
 
-# profile-site
+<p align="center">
+  <a href="https://github.com/0Inexis0/profile-site/stargazers"><img src="https://img.shields.io/github/stars/0Inexis0/profile-site?style=flat-square&logo=github&logoColor=eef2ef&label=stars&labelColor=0b0e0d&color=1a7f4b" alt="GitHub stars"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1a7f4b?style=flat-square&labelColor=0b0e0d" alt="License: MIT"></a>
+  <a href="https://github.com/0Inexis0/profile-site/commits/main"><img src="https://img.shields.io/github/last-commit/0Inexis0/profile-site?style=flat-square&label=last%20commit&labelColor=0b0e0d&color=1a7f4b" alt="Last commit"></a>
+  <img src="https://img.shields.io/badge/build%20step-none-1a7f4b?style=flat-square&labelColor=0b0e0d" alt="No build step">
+  <img src="https://img.shields.io/badge/node-%E2%89%A518-1a7f4b?style=flat-square&logo=nodedotjs&logoColor=eef2ef&labelColor=0b0e0d" alt="Node.js 18 or newer">
+</p>
 
 A minimal personal profile page: your picture, your name, a short bio, all
 your accounts as icons and a list of your projects, on a dark page with an
