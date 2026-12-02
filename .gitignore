@@ -13,3 +13,6 @@ Thumbs.db
 .claude/
 .vscode/
 .idea/
+
+# Personal deploy setup (server address, paths) stays local
+deploy/
